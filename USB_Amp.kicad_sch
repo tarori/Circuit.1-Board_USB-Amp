@@ -3534,7 +3534,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Inductor_* L_* *Ferrite*"
+			(property "ki_fp_filters" "Inductor_* L_* *Ferrite* R_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3711,7 +3711,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(property "ki_fp_filters" "LED_* D_*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6487,7 +6487,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:C_1608"
 			(at 163.5252 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -6954,7 +6954,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:R_1608"
 			(at 37.084 70.104 90)
 			(hide yes)
 			(show_name no)
@@ -7035,7 +7035,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:C_1608"
 			(at 94.9452 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7194,7 +7194,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:C_1608"
 			(at 148.2852 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -7275,7 +7275,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:2012"
+		(property "Footprint" "my_rcl:C_2012"
 			(at 56.8452 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7356,7 +7356,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:C_1608"
 			(at 105.1052 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7915,7 +7915,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_rcl:1005"
+		(property "Footprint" "my_rcl:R_1005"
 			(at 174.244 100.584 90)
 			(hide yes)
 			(show_name no)
@@ -8227,7 +8227,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:R_1608"
 			(at 44.196 47.244 90)
 			(hide yes)
 			(show_name no)
@@ -8308,7 +8308,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:R_1608"
 			(at 50.8 50.038 90)
 			(hide yes)
 			(show_name no)
@@ -8633,7 +8633,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:R_1608"
 			(at 47.244 169.164 90)
 			(hide yes)
 			(show_name no)
@@ -9103,7 +9103,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:C_1608"
 			(at 89.8652 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9433,7 +9433,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:R_1608"
 			(at 39.624 169.164 90)
 			(hide yes)
 			(show_name no)
@@ -9746,7 +9746,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:R_1608"
 			(at 32.004 169.164 90)
 			(hide yes)
 			(show_name no)
@@ -9980,7 +9980,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:R_1608"
 			(at 44.704 70.104 90)
 			(hide yes)
 			(show_name no)
@@ -10920,7 +10920,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:1005"
+		(property "Footprint" "my_rcl:C_1005"
 			(at 110.1852 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -11621,7 +11621,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_rcl:1005"
+		(property "Footprint" "my_rcl:R_1005"
 			(at 174.244 103.124 90)
 			(hide yes)
 			(show_name no)
@@ -12097,7 +12097,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:1005"
+		(property "Footprint" "my_rcl:C_1005"
 			(at 87.3252 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -12614,7 +12614,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:C_1608"
 			(at 115.2652 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -13017,7 +13017,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:2012"
+		(property "Footprint" "my_rcl:C_2012"
 			(at 84.7852 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -13175,7 +13175,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:C_1608"
 			(at 100.0252 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -13254,7 +13254,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_rcl:1005"
+		(property "Footprint" "my_rcl:R_1005"
 			(at 174.244 110.744 90)
 			(hide yes)
 			(show_name no)
@@ -13491,7 +13491,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:C_1608"
 			(at 120.3452 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -13572,7 +13572,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:C_1608"
 			(at 140.6652 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -13807,7 +13807,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:R_1608J"
 			(at 153.924 52.324 90)
 			(hide yes)
 			(show_name no)
@@ -13888,7 +13888,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:C_1608"
 			(at 171.1452 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -14277,7 +14277,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_rcl:1005"
+		(property "Footprint" "my_rcl:R_1005"
 			(at 174.244 105.664 90)
 			(hide yes)
 			(show_name no)
@@ -14436,7 +14436,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:C_1608"
 			(at 61.9252 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -14517,7 +14517,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:1608"
+		(property "Footprint" "my_rcl:C_1608"
 			(at 110.1852 57.15 0)
 			(hide yes)
 			(show_name no)
