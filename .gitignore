@@ -1,0 +1,4 @@
+Gerber/
+gerb/
+*.lck
+*-backups/
