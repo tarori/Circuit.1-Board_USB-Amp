@@ -407,8 +407,8 @@
 			)
 			(symbol "TESTPIN_0_1"
 				(circle
-					(center 0 3.81)
-					(radius 0.635)
+					(center 0 3.556)
+					(radius 0.508)
 					(stroke
 						(width 0)
 						(type default)
@@ -418,8 +418,8 @@
 					)
 				)
 				(circle
-					(center 0 3.81)
-					(radius 1.27)
+					(center 0 3.556)
+					(radius 1.016)
 					(stroke
 						(width 0)
 						(type default)
@@ -5679,6 +5679,16 @@
 	)
 	(wire
 		(pts
+			(xy 22.86 53.34) (xy 25.4 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2f27660-ffab-4f80-a7a4-2ba794c7e43c")
+	)
+	(wire
+		(pts
 			(xy 38.1 147.32) (xy 38.1 149.86)
 		)
 		(stroke
@@ -6537,6 +6547,26 @@
 		)
 		(uuid "2e5faa53-2e3b-438b-a1e2-4d358d25dd18")
 	)
+	(label "VIN-"
+		(at 38.1 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "411f5c7c-4857-43e4-a95b-75547c55a648")
+	)
+	(label "VIN+"
+		(at 22.86 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4c678099-c862-4a63-bae2-d6d90b460a39")
+	)
 	(label "GND_L"
 		(at 129.54 93.98 270)
 		(effects
@@ -6556,6 +6586,16 @@
 			(justify left bottom)
 		)
 		(uuid "653234e9-5648-4b02-9d1a-b5c0488620ab")
+	)
+	(label "VIN+"
+		(at 38.1 17.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "72e0e89c-b74b-43e5-8275-d8ab01d04796")
 	)
 	(label "GND_R"
 		(at 129.54 165.1 270)
@@ -7237,6 +7277,82 @@
 		)
 	)
 	(symbol
+		(lib_id "my_connector:TESTPIN")
+		(at 33.02 53.34 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07c59c9c-f1fa-4a7d-8241-28a7c5fa2988")
+		(property "Reference" "TP24"
+			(at 41.275 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED+"
+			(at 39.37 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "my_connector:TESTPIN_MID"
+			(at 33.02 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 33.02 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "96d2e9be-fb0e-4f33-9799-f242d154a3f8")
+		)
+		(instances
+			(project "USB_Amp"
+				(path "/f24b930c-14b2-4cf6-b2c8-3da2078617ae"
+					(reference "TP24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "my_supply:GND")
 		(at 88.9 73.66 180)
 		(unit 1)
@@ -7506,7 +7622,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_ic:TDA7295"
+		(property "Footprint" ""
 			(at 160.02 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -8401,6 +8517,82 @@
 			(project "USB_Amp"
 				(path "/f24b930c-14b2-4cf6-b2c8-3da2078617ae"
 					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "my_connector:TESTPIN")
+		(at 33.02 58.42 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "19260f53-f716-411f-8e99-57cb46bf4b91")
+		(property "Reference" "TP25"
+			(at 41.275 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED-"
+			(at 39.37 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "my_connector:TESTPIN_MID"
+			(at 33.02 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 33.02 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "96d2e9be-fb0e-4f33-9799-f242d154a3f9")
+		)
+		(instances
+			(project "USB_Amp"
+				(path "/f24b930c-14b2-4cf6-b2c8-3da2078617ae"
+					(reference "TP25")
 					(unit 1)
 				)
 			)
@@ -9634,7 +9826,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_ic:TO-220-3"
+		(property "Footprint" ""
 			(at 63.5 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -9870,7 +10062,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:C_1608"
+		(property "Footprint" "my_rcl:C_2012"
 			(at 143.2052 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -11332,7 +11524,7 @@
 	)
 	(symbol
 		(lib_id "my_supply:GND")
-		(at 40.64 53.34 0)
+		(at 50.8 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11342,7 +11534,7 @@
 		(dnp no)
 		(uuid "43d0e2fa-b212-4df8-abe0-9653c4e4c49d")
 		(property "Reference" "#PWR098"
-			(at 40.64 59.69 0)
+			(at 50.8 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11353,7 +11545,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 40.64 57.15 0)
+			(at 50.8 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11364,7 +11556,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 40.64 53.34 0)
+			(at 50.8 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11375,7 +11567,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 53.34 0)
+			(at 50.8 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11386,7 +11578,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 40.64 53.34 0)
+			(at 50.8 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12701,7 +12893,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_ic:TDA7295"
+		(property "Footprint" ""
 			(at 160.02 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -13406,7 +13598,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:C_1608"
+		(property "Footprint" "my_rcl:C_2012"
 			(at 143.2052 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -13643,7 +13835,7 @@
 	)
 	(symbol
 		(lib_id "my_supply:GND")
-		(at 50.8 53.34 0)
+		(at 60.96 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13653,7 +13845,7 @@
 		(dnp no)
 		(uuid "6133fd3c-b840-4289-898e-d12f5c4f6b30")
 		(property "Reference" "#PWR087"
-			(at 50.8 59.69 0)
+			(at 60.96 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13664,7 +13856,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 50.8 57.15 0)
+			(at 60.96 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13675,7 +13867,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 50.8 53.34 0)
+			(at 60.96 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13686,7 +13878,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 53.34 0)
+			(at 60.96 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13697,7 +13889,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 50.8 53.34 0)
+			(at 60.96 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13827,7 +14019,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_ic:TDA7295"
+		(property "Footprint" ""
 			(at 165.1 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -14394,7 +14586,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_ic:TDA7295"
+		(property "Footprint" ""
 			(at 165.1 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -14931,7 +15123,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u"
+		(property "Value" "47u"
 			(at 180.848 156.972 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16510,6 +16702,84 @@
 	)
 	(symbol
 		(lib_id "my_supply:GND")
+		(at 33.02 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9148adfc-d56b-46a4-800a-da400be1544c")
+		(property "Reference" "#PWR0189"
+			(at 33.02 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 33.02 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.02 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 33.02 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "153e093b-60b3-472c-96b0-2a5b270c0685")
+		)
+		(instances
+			(project "USB_Amp"
+				(path "/f24b930c-14b2-4cf6-b2c8-3da2078617ae"
+					(reference "#PWR0189")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "my_supply:GND")
 		(at 127 25.4 0)
 		(unit 1)
 		(body_style 1)
@@ -17088,7 +17358,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_ic:TO-220-3"
+		(property "Footprint" ""
 			(at 127 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -18045,7 +18315,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22u"
+		(property "Value" "47u"
 			(at 180.848 85.852 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -18309,7 +18579,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_ic:TO-220-3"
+		(property "Footprint" ""
 			(at 55.88 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -18760,7 +19030,7 @@
 	)
 	(symbol
 		(lib_id "my_connector:Heatsink")
-		(at 50.8 50.8 0)
+		(at 60.96 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18770,7 +19040,7 @@
 		(dnp no)
 		(uuid "c3b74791-4260-4d20-a1bf-f88e5a993b00")
 		(property "Reference" "HT4"
-			(at 50.8 46.99 0)
+			(at 60.96 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18780,7 +19050,7 @@
 			)
 		)
 		(property "Value" "HT"
-			(at 50.8 50.8 0)
+			(at 60.96 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18790,7 +19060,7 @@
 			)
 		)
 		(property "Footprint" "my_connector:HT-16BP017"
-			(at 50.8 50.8 0)
+			(at 60.96 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18801,7 +19071,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 50.8 50.8 0)
+			(at 60.96 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18812,7 +19082,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 50.8 50.8 0)
+			(at 60.96 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19356,7 +19626,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_ic:TO-220-3"
+		(property "Footprint" ""
 			(at 81.28 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -19742,7 +20012,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_ic:TO-220-3"
+		(property "Footprint" ""
 			(at 63.5 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -20772,7 +21042,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_ic:TO-220-3"
+		(property "Footprint" ""
 			(at 91.44 15.24 0)
 			(hide yes)
 			(show_name no)
@@ -20818,8 +21088,8 @@
 		)
 	)
 	(symbol
-		(lib_id "my_connector:Heatsink")
-		(at 40.64 50.8 0)
+		(lib_id "my_rcl:R")
+		(at 29.21 53.34 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20827,9 +21097,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "e7378f29-994c-4969-8c5e-2c0f47bd574f")
-		(property "Reference" "HT3"
-			(at 40.64 46.99 0)
+		(uuid "e648587f-1c68-425a-80b0-c803ac291572")
+		(property "Reference" "R39"
+			(at 29.21 51.308 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20838,8 +21108,8 @@
 				)
 			)
 		)
-		(property "Value" "HT"
-			(at 40.64 50.8 0)
+		(property "Value" "10k"
+			(at 29.21 55.372 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20848,8 +21118,8 @@
 				)
 			)
 		)
-		(property "Footprint" "my_connector:HT-17PB024"
-			(at 40.64 50.8 0)
+		(property "Footprint" "my_rcl:R_2012"
+			(at 29.464 52.324 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20860,7 +21130,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 40.64 50.8 0)
+			(at 29.21 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20871,7 +21141,86 @@
 			)
 		)
 		(property "Description" ""
-			(at 40.64 50.8 0)
+			(at 29.21 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1218e3d2-4e2f-499a-9c07-4b5aa3ef3b6c")
+		)
+		(pin "2"
+			(uuid "2158ad4d-8cea-4cf1-9ee1-3cbaa452fdf7")
+		)
+		(instances
+			(project "USB_Amp"
+				(path "/f24b930c-14b2-4cf6-b2c8-3da2078617ae"
+					(reference "R39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "my_connector:Heatsink")
+		(at 50.8 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e7378f29-994c-4969-8c5e-2c0f47bd574f")
+		(property "Reference" "HT3"
+			(at 50.8 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HT"
+			(at 50.8 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "my_connector:HT-17PB024"
+			(at 50.8 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21482,7 +21831,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_connector:Hole_3.2mm_CON"
+		(property "Footprint" ""
 			(at 170.18 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -22187,7 +22536,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_ic:TO-220-3"
+		(property "Footprint" ""
 			(at 55.88 81.28 0)
 			(hide yes)
 			(show_name no)
