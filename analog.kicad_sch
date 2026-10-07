@@ -10447,7 +10447,7 @@
 				)
 			)
 		)
-		(property "Value" "3.6k"
+		(property "Value" "2.7k"
 			(at 40.132 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11621,7 +11621,7 @@
 				)
 			)
 		)
-		(property "Value" "3.6k"
+		(property "Value" "2.7k"
 			(at 40.132 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14415,7 +14415,7 @@
 				)
 			)
 		)
-		(property "Value" "3.6k"
+		(property "Value" "2.7k"
 			(at 40.132 166.37 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18084,7 +18084,7 @@
 				)
 			)
 		)
-		(property "Value" "3.6k"
+		(property "Value" "2.7k"
 			(at 40.132 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19059,7 +19059,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_connector:HT-16BP017"
+		(property "Footprint" "my_connector:HT-16PB017"
 			(at 60.96 54.61 0)
 			(hide yes)
 			(show_name no)
