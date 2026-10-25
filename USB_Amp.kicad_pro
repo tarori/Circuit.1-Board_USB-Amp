@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.0,
+          "min_clearance": 0.2032,
           "min_island_area": 10.0,
           "min_thickness": 0.2032,
           "pad_connection": 2,
@@ -177,7 +177,7 @@
         "min_text_thickness": 0.15,
         "min_through_hole_diameter": 0.35,
         "min_track_width": 0.1524,
-        "min_via_annular_width": 0.1,
+        "min_via_annular_width": 0.15,
         "min_via_diameter": 0.55,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
@@ -732,6 +732,14 @@
     "legacy_lib_list": [],
     "meta": {
       "version": 1
+    },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
     },
     "page_layout_descr_file": "kicad-embed://no_frame.kicad_wks",
     "plot_directory": "",

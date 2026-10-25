@@ -2040,7 +2040,7 @@
 				)
 			)
 			(property "Footprint" "my_ic:OSC_3225"
-				(at 17.78 -8.89 0)
+				(at 8.89 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2095,13 +2095,24 @@
 						(type background)
 					)
 				)
-				(polyline
+				(bezier
 					(pts
-						(xy -1.27 -0.762) (xy -1.016 -0.762) (xy -1.016 0.762) (xy -0.508 0.762) (xy -0.508 -0.762) (xy 0 -0.762)
-						(xy 0 0.762) (xy 0.508 0.762) (xy 0.508 -0.762) (xy 0.762 -0.762)
+						(xy -1.27 0) (xy -0.635 1.905) (xy 0 0) (xy 0 0)
 					)
 					(stroke
-						(width 0)
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(bezier
+					(pts
+						(xy 1.27 0) (xy 0.635 -1.905) (xy 0 0) (xy 0 0)
+					)
+					(stroke
+						(width 0.254)
 						(type default)
 					)
 					(fill
@@ -2110,6 +2121,18 @@
 				)
 			)
 			(symbol "OSC_1_1"
+				(circle
+					(center 0 0)
+					(radius 1.905)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type color)
+						(color 255 255 255 1)
+					)
+				)
 				(pin input line
 					(at -7.62 0 0)
 					(length 2.54)

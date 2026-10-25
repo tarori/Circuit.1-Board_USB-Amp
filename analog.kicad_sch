@@ -15283,7 +15283,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1000u"
+		(property "Value" "4700u"
 			(at 46.228 24.892 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -15294,7 +15294,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:CPOL_E5-13"
+		(property "Footprint" "my_rcl:CPOL_E7.5-16"
 			(at 46.6852 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -18004,7 +18004,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1000u"
+		(property "Value" "4700u"
 			(at 46.228 40.132 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -18015,7 +18015,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:CPOL_E5-13"
+		(property "Footprint" "my_rcl:CPOL_E7.5-16"
 			(at 46.6852 41.91 0)
 			(hide yes)
 			(show_name no)
