@@ -76,16 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "shorting_items|162500000|126000000|5ca755ea-28a0-49a8-bab4-2c7ae8bd43df|aded702d-c9f1-4210-8f21-216769c5a6be",
-          ""
-        ],
-        [
-          "shorting_items|166500000|126000000|3242bdf7-73b1-4b75-b4b6-b1b6b39eb47e|e701670e-3d9f-4342-ad2f-5dd75c71bce9",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },

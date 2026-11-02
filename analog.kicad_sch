@@ -9356,7 +9356,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:C_2012"
+		(property "Footprint" "my_rcl:C_3216"
 			(at 56.8452 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -11558,7 +11558,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:C_2012"
+		(property "Footprint" "my_rcl:C_3216"
 			(at 49.2252 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -11796,7 +11796,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:C_2012"
+		(property "Footprint" "my_rcl:C_3216"
 			(at 41.6052 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -12265,7 +12265,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "my_rcl:C_2012"
+		(property "Footprint" "my_rcl:C_3216"
 			(at 33.9852 123.19 0)
 			(hide yes)
 			(show_name no)
