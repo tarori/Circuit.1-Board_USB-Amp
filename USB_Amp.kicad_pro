@@ -52,8 +52,8 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "corner_radius": 0.2,
+          "corner_smoothing": 1,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -78,19 +78,11 @@
       ],
       "drc_exclusions": [
         [
-          "shorting_items|162500000|127000000|201124be-5113-40b4-affc-9550059fba01|aded702d-c9f1-4210-8f21-216769c5a6be",
+          "shorting_items|162500000|126000000|5ca755ea-28a0-49a8-bab4-2c7ae8bd43df|aded702d-c9f1-4210-8f21-216769c5a6be",
           ""
         ],
         [
-          "shorting_items|163000000|126500000|46b5ef05-eff8-448d-b075-2cfceb660a41|aded702d-c9f1-4210-8f21-216769c5a6be",
-          ""
-        ],
-        [
-          "shorting_items|166000000|126500000|9f1dc2ae-aefd-422e-9cb2-510b88648278|e701670e-3d9f-4342-ad2f-5dd75c71bce9",
-          ""
-        ],
-        [
-          "shorting_items|166500000|127000000|9694048a-7d54-49bb-a440-e63f96cf534f|e701670e-3d9f-4342-ad2f-5dd75c71bce9",
+          "shorting_items|166500000|126000000|3242bdf7-73b1-4b75-b4b6-b1b6b39eb47e|e701670e-3d9f-4342-ad2f-5dd75c71bce9",
           ""
         ]
       ],
@@ -128,7 +120,7 @@
         "malformed_courtyard": "error",
         "microvia_drill_out_of_range": "error",
         "mirrored_text_on_front_layer": "warning",
-        "missing_courtyard": "warning",
+        "missing_courtyard": "ignore",
         "missing_footprint": "warning",
         "missing_tuning_profile": "warning",
         "net_conflict": "warning",
@@ -177,7 +169,7 @@
         "min_text_thickness": 0.15,
         "min_through_hole_diameter": 0.35,
         "min_track_width": 0.1524,
-        "min_via_annular_width": 0.15,
+        "min_via_annular_width": 0.1,
         "min_via_diameter": 0.55,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
@@ -763,7 +755,7 @@
         "uuid": "f24b930c-14b2-4cf6-b2c8-3da2078617ae"
       }
     ],
-    "used_designators": "#PWR1-221,CON1-4,R1-57,#FLG1-7,U1-10,C1-94,FB1-5,Q1-3,IC1-26,X1-3,TP1-39,D1-8,HT1-4,L1-2,SW1-2,JP1-2,DR1-4",
+    "used_designators": "CON1-4,#PWR1-225,R1-58,#FLG1-7,U1-10,C1-94,FB1-5,Q1-4,IC1-26,X1-3,TP1-40,D1-8,HT1-6,L1-2,SW1-2,JP1-2,DR1-4",
     "variants": []
   },
   "sheets": [

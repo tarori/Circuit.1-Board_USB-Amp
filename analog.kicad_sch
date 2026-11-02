@@ -4300,12 +4300,20 @@
 		(uuid "577bad23-29ea-41c2-9ba7-c53832fd9f32")
 	)
 	(no_connect
+		(at 172.72 124.46)
+		(uuid "67299a3b-93d7-4fc6-83c9-d0f668ffcb4a")
+	)
+	(no_connect
 		(at 246.38 109.22)
 		(uuid "cc2e728d-89a7-4911-af7e-a85f347c0a8c")
 	)
 	(no_connect
 		(at 160.02 114.3)
 		(uuid "d627b4ca-5094-4539-b862-c60e8d202a1b")
+	)
+	(no_connect
+		(at 160.02 124.46)
+		(uuid "fb03c9fc-033e-449f-83a6-e507552fbe70")
 	)
 	(wire
 		(pts
@@ -7591,6 +7599,82 @@
 		)
 	)
 	(symbol
+		(lib_id "my_connector:Heatsink")
+		(at 172.72 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e753c5e-0262-4214-8ace-ba2e26c714b7")
+		(property "Reference" "HT6"
+			(at 172.72 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HT"
+			(at 172.72 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "my_connector:HT-30P61A"
+			(at 172.72 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 172.72 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "HT"
+			(uuid "aaf0bb25-95ce-46bd-b0e9-186e5ec1b966")
+		)
+		(instances
+			(project "USB_Amp"
+				(path "/f24b930c-14b2-4cf6-b2c8-3da2078617ae"
+					(reference "HT6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "my_supply:+15V")
 		(at 160.02 144.78 0)
 		(unit 1)
@@ -7688,7 +7772,7 @@
 				)
 			)
 		)
-		(property "Value" "DAC_RN"
+		(property "Value" "RN"
 			(at 93.98 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8398,7 +8482,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_connector:HT-17PB024"
+		(property "Footprint" "my_connector:HT-30P61A"
 			(at 172.72 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -8700,7 +8784,7 @@
 				)
 			)
 		)
-		(property "Value" "DAC_RP"
+		(property "Value" "RP"
 			(at 93.98 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9984,7 +10068,7 @@
 				)
 			)
 		)
-		(property "Footprint" "my_connector:HT-17PB024"
+		(property "Footprint" "my_connector:HT-30P61A"
 			(at 160.02 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -18395,7 +18479,7 @@
 				)
 			)
 		)
-		(property "Value" "DAC_LN"
+		(property "Value" "LN"
 			(at 93.98 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18851,6 +18935,82 @@
 			(project "USB_Amp"
 				(path "/f24b930c-14b2-4cf6-b2c8-3da2078617ae"
 					(reference "#PWR0103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "my_connector:Heatsink")
+		(at 160.02 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "beb6a32d-3ee5-479d-9525-42da64ceeef7")
+		(property "Reference" "HT5"
+			(at 160.02 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "HT"
+			(at 160.02 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "my_connector:HT-30P61A"
+			(at 160.02 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 160.02 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "HT"
+			(uuid "0dd75270-44df-43fd-9d41-987c89a9c0c8")
+		)
+		(instances
+			(project "USB_Amp"
+				(path "/f24b930c-14b2-4cf6-b2c8-3da2078617ae"
+					(reference "HT5")
 					(unit 1)
 				)
 			)
@@ -20856,6 +21016,84 @@
 	)
 	(symbol
 		(lib_id "my_supply:GND")
+		(at 256.54 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e334fa11-1fb4-4865-847a-fffd4d4abd74")
+		(property "Reference" "#PWR0222"
+			(at 256.54 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 256.54 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 256.54 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 256.54 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "03f9a311-0256-43fc-9ae6-8a7cfcbf3533")
+		)
+		(instances
+			(project "USB_Amp"
+				(path "/f24b930c-14b2-4cf6-b2c8-3da2078617ae"
+					(reference "#PWR0222")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "my_supply:GND")
 		(at 93.98 172.72 270)
 		(unit 1)
 		(body_style 1)
@@ -21636,6 +21874,82 @@
 		)
 	)
 	(symbol
+		(lib_id "my_connector:TESTPIN")
+		(at 256.54 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ef61b939-bc11-4cf8-a6df-3a7601b06ee9")
+		(property "Reference" "TP40"
+			(at 256.54 76.835 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND_C"
+			(at 256.54 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "my_connector:TESTPIN_Large"
+			(at 256.54 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 256.54 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 256.54 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d4217717-832c-4ae4-a715-7983fc43377e")
+		)
+		(instances
+			(project "USB_Amp"
+				(path "/f24b930c-14b2-4cf6-b2c8-3da2078617ae"
+					(reference "TP40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "my_rcl:C")
 		(at 30.48 144.78 0)
 		(mirror y)
@@ -22134,7 +22448,7 @@
 				)
 			)
 		)
-		(property "Value" "DAC_LP"
+		(property "Value" "LP"
 			(at 93.98 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)

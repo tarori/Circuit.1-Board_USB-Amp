@@ -2208,6 +2208,193 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "my_ic:Q_NPN_SC59"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 2.54 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Q_NPN_SC59"
+				(at 2.54 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "my_ic:SC-59"
+				(at 5.08 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "BJT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Q_NPN_SC59_0_1"
+				(polyline
+					(pts
+						(xy 0 1.905) (xy 0 -1.905)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 0.762 -2.286) (xy 2.032 -2.286) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "Q_NPN_SC59_1_1"
+				(pin input line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -2.54 90)
+					(length 0)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 2.54 270)
+					(length 0)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "my_ic:STM32G030F"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -5937,6 +6124,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 182.88) (xy 124.46 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5223da36-f875-450c-b153-0b324b5d1037")
+	)
+	(wire
+		(pts
 			(xy 204.47 35.56) (xy 205.74 35.56)
 		)
 		(stroke
@@ -6304,6 +6501,16 @@
 			(type default)
 		)
 		(uuid "6dadf08b-e974-4710-90bf-4d4102f56110")
+	)
+	(wire
+		(pts
+			(xy 132.08 182.88) (xy 134.62 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "712afdfd-8f1f-4aad-b28f-2472a570f3b0")
 	)
 	(wire
 		(pts
@@ -7057,6 +7264,16 @@
 	)
 	(wire
 		(pts
+			(xy 139.7 180.34) (xy 139.7 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b42e2e04-78b3-4a2f-90e0-254ad12f0303")
+	)
+	(wire
+		(pts
 			(xy 175.26 125.73) (xy 175.26 124.46)
 		)
 		(stroke
@@ -7795,7 +8012,7 @@
 		)
 		(uuid "0b94ce62-1561-437e-b8f7-2b333af65db0")
 	)
-	(label "STM_IO10"
+	(label "AMP_EN"
 		(at 88.9 187.96 180)
 		(effects
 			(font
@@ -7845,7 +8062,7 @@
 		)
 		(uuid "17035856-2432-429a-bd57-11f50427158a")
 	)
-	(label "STM_IO10"
+	(label "STM_AMP_ENB"
 		(at 76.2 162.56 270)
 		(effects
 			(font
@@ -7894,6 +8111,26 @@
 			(justify right bottom)
 		)
 		(uuid "4f9c8c6c-7e15-4c40-9942-9046be9ec49a")
+	)
+	(label "AMP_EN"
+		(at 139.7 177.8 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "623aa12c-05a2-45b8-9646-825687995620")
+	)
+	(label "STM_AMP_ENB"
+		(at 121.92 182.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "63b6182d-58e8-4897-8fa6-5960842eb28d")
 	)
 	(label "DAC_AVDD"
 		(at 121.92 81.28 0)
@@ -11642,6 +11879,84 @@
 		)
 	)
 	(symbol
+		(lib_id "my_supply:GND")
+		(at 139.7 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "35659fa5-ecc9-4906-9ec3-94a18963f8b4")
+		(property "Reference" "#PWR0223"
+			(at 139.7 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 139.7 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 139.7 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "923a6516-a2a8-42e7-b721-714b47a9ee70")
+		)
+		(instances
+			(project "USB_Amp"
+				(path "/c23ce143-2fde-4df2-9508-6f4fba5e05e6"
+					(reference "#PWR0223")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "my_rcl:C")
 		(at 201.93 30.48 90)
 		(unit 1)
@@ -13095,8 +13410,8 @@
 				)
 			)
 		)
-		(property "Value" "IO10"
-			(at 99.06 189.23 90)
+		(property "Value" "EN"
+			(at 98.425 189.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14413,6 +14728,85 @@
 			(project "USB_Amp"
 				(path "/c23ce143-2fde-4df2-9508-6f4fba5e05e6"
 					(reference "C25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "my_rcl:R")
+		(at 128.27 182.88 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "720ce71e-ca59-4b20-9c7f-2caa3a0793bd")
+		(property "Reference" "R58"
+			(at 128.27 180.848 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1.5k"
+			(at 128.27 184.912 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "my_rcl:R_1608"
+			(at 128.524 181.864 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 128.27 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5bbac502-0a56-405b-a5ef-f695373b7853")
+		)
+		(pin "2"
+			(uuid "ad0bc697-2090-4523-ba7c-a532dd96de6a")
+		)
+		(instances
+			(project "USB_Amp"
+				(path "/c23ce143-2fde-4df2-9508-6f4fba5e05e6"
+					(reference "R58")
 					(unit 1)
 				)
 			)
@@ -17597,6 +17991,90 @@
 			(project "USB_Amp"
 				(path "/c23ce143-2fde-4df2-9508-6f4fba5e05e6"
 					(reference "#PWR0193")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "my_ic:Q_NPN_SC59")
+		(at 137.16 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c88a840a-10b6-4804-a190-80cc277cd6ac")
+		(property "Reference" "Q4"
+			(at 139.7 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "NPN"
+			(at 139.7 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "my_ic:SC-59"
+			(at 142.24 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "93a313d6-cfd3-4af4-a349-d5c1f2d21a19")
+		)
+		(pin "2"
+			(uuid "3a16c618-16b3-428c-9bea-ecab92f0f35a")
+		)
+		(pin "1"
+			(uuid "a7c2d8e2-fd19-4706-bedc-1e45adc33d00")
+		)
+		(instances
+			(project "USB_Amp"
+				(path "/c23ce143-2fde-4df2-9508-6f4fba5e05e6"
+					(reference "Q4")
 					(unit 1)
 				)
 			)
