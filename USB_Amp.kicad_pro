@@ -52,8 +52,8 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.2,
-          "corner_smoothing": 1,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -161,7 +161,7 @@
         "min_through_hole_diameter": 0.35,
         "min_track_width": 0.1524,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.55,
+        "min_via_diameter": 0.6,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -221,6 +221,7 @@
         0.8128,
         1.016,
         1.27,
+        1.524,
         2.032,
         2.54,
         3.048
@@ -257,7 +258,7 @@
           "drill": 0.0
         },
         {
-          "diameter": 0.55,
+          "diameter": 0.6,
           "drill": 0.35
         },
         {
@@ -542,7 +543,7 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2032,
         "tuning_profile": "",
-        "via_diameter": 0.55,
+        "via_diameter": 0.6,
         "via_drill": 0.35,
         "wire_width": 6
       },
@@ -746,7 +747,7 @@
         "uuid": "f24b930c-14b2-4cf6-b2c8-3da2078617ae"
       }
     ],
-    "used_designators": "CON1-4,#PWR1-225,R1-60,#FLG1-7,U1-10,C1-94,FB1-5,Q1-4,IC1-26,X1-3,TP1-40,D1-8,HT1-6,L1-3,SW1-2,JP1-2,DR1-4",
+    "used_designators": "CON1-4,#PWR1-227,R1-64,#FLG1-7,U1-10,C1-102,FB1-5,Q1-4,IC1-26,X1-3,TP1-42,D1-8,HT1-6,L1-3,SW1-2,JP1-2,DR1-4",
     "variants": []
   },
   "sheets": [

@@ -7434,7 +7434,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00eb2927-4109-4e01-8935-1015b5230418")
-		(property "Reference" "C13"
+		(property "Reference" "C16"
 			(at 163.068 151.638 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -7498,7 +7498,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "C13")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -7515,7 +7515,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "011d1924-657b-46a2-8489-6677bb4ccdb7")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR025"
 			(at 83.82 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -7576,7 +7576,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR019")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -7593,7 +7593,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "04427bdd-a430-4701-bbe5-d4588d9230f0")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR053"
 			(at 161.29 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -7653,7 +7653,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR044")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)
@@ -7670,7 +7670,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "067e4c9b-b55c-41fe-8f8a-8750c62699bc")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR061"
 			(at 170.18 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -7730,7 +7730,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR052")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -7747,7 +7747,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06f17580-3690-4cc5-a559-fcb05753b83a")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR052"
 			(at 154.94 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -7807,7 +7807,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR043")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -7824,7 +7824,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "09f8ef9f-7cb4-4181-8071-78e8703160fa")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR030"
 			(at 96.52 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -7885,7 +7885,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR024")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -7903,7 +7903,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0b550bf0-bea0-453e-bd8f-55296ec10ba0")
-		(property "Reference" "R1"
+		(property "Reference" "R2"
 			(at 36.068 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7965,7 +7965,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "R1")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -8063,7 +8063,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0c10c2b5-00f5-46c1-861c-945e2d829366")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR020"
 			(at 71.12 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -8124,7 +8124,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR014")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -8141,7 +8141,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e58071d-524d-4b90-9d4f-427c4c103fbf")
-		(property "Reference" "C12"
+		(property "Reference" "C15"
 			(at 147.828 151.638 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -8205,7 +8205,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "C12")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -8303,7 +8303,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "11fc0582-fd56-432f-ba98-5e8e99a2e754")
-		(property "Reference" "#PWR0205"
+		(property "Reference" "#PWR073"
 			(at 203.2 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -8364,7 +8364,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0205")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -8381,7 +8381,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "14b75baa-86d1-427d-bed8-6d748156c189")
-		(property "Reference" "R4"
+		(property "Reference" "R8"
 			(at 217.17 81.788 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8443,7 +8443,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "R4")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -8541,7 +8541,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "184067aa-934e-4bc8-b4ea-baf0a2d6f95e")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR056"
 			(at 162.56 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -8602,7 +8602,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR047")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -8619,7 +8619,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1aad14d9-8a3c-47cd-9510-6e03d1b0d19a")
-		(property "Reference" "#PWR0179"
+		(property "Reference" "#PWR041"
 			(at 119.38 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8680,7 +8680,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0179")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -8697,7 +8697,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1e9fb4eb-02db-473e-91ec-1bf3064341d2")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR017"
 			(at 63.5 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8758,7 +8758,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR013")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -8775,7 +8775,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2007502f-476b-4548-affc-fcd0cec6c9c9")
-		(property "Reference" "#PWR053"
+		(property "Reference" "#PWR062"
 			(at 170.18 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -8836,7 +8836,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR053")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -8853,7 +8853,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20f79ab6-d5c6-4134-aa2d-02013348e8de")
-		(property "Reference" "D6"
+		(property "Reference" "D1"
 			(at 30.48 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8926,7 +8926,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "D6")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -8943,7 +8943,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "21379015-767a-4ac4-bb50-0cf7607b8d14")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR039"
 			(at 109.22 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -9004,7 +9004,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR033")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -9021,7 +9021,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "214947b3-852e-48fb-ae73-f5ef34b27481")
-		(property "Reference" "#PWR0204"
+		(property "Reference" "#PWR072"
 			(at 203.2 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -9081,7 +9081,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0204")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -9176,7 +9176,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "23edc28d-ae61-4e6f-b629-41adb5642cd9")
-		(property "Reference" "#PWR0200"
+		(property "Reference" "#PWR068"
 			(at 203.2 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -9236,7 +9236,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0200")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -9253,7 +9253,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "26589b80-906e-43b3-8581-e80b532bcedf")
-		(property "Reference" "TP34"
+		(property "Reference" "TP3"
 			(at 177.8 150.495 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9312,7 +9312,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "TP34")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -9329,7 +9329,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "26a7afc9-991e-43be-8e06-31f7cf9a92a2")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR033"
 			(at 95.25 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -9389,7 +9389,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR027")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -9406,7 +9406,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "26eecdb0-cd2a-4a1b-835b-d2b69a28a2fb")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR024"
 			(at 76.2 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -9466,7 +9466,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR018")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -9484,7 +9484,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "27a47960-306d-4a2e-b1a2-bff290dfdd48")
-		(property "Reference" "R44"
+		(property "Reference" "R4"
 			(at 44.45 46.228 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9546,7 +9546,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "R44")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -9644,7 +9644,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c168003-6e25-4634-8a17-a50da58066bf")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR038"
 			(at 109.22 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -9704,7 +9704,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR032")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -9721,7 +9721,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "32cade85-7bf5-4506-bb4b-657703429efa")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR054"
 			(at 151.13 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -9782,7 +9782,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR045")
+					(reference "#PWR054")
 					(unit 1)
 				)
 			)
@@ -9799,7 +9799,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "34674df9-dd8b-406a-83a8-8581ea840e03")
-		(property "Reference" "D8"
+		(property "Reference" "D3"
 			(at 45.72 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9872,7 +9872,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "D8")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -9890,7 +9890,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3559fa67-d475-4b5e-be45-971fcfaea568")
-		(property "Reference" "R48"
+		(property "Reference" "R6"
 			(at 46.228 168.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9952,7 +9952,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "R48")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -9969,7 +9969,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3680e2b1-584a-45e8-833f-c155b8bcc2af")
-		(property "Reference" "#FLG06"
+		(property "Reference" "#FLG01"
 			(at 55.88 43.815 0)
 			(hide yes)
 			(show_name no)
@@ -10030,7 +10030,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#FLG06")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -10047,7 +10047,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "36888f76-50e9-4e5d-a396-d84cee80e1e1")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR034"
 			(at 105.41 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -10108,7 +10108,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR028")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -10125,7 +10125,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3bbf8677-5869-4174-beff-c4af38995ca0")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR07"
 			(at 44.45 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -10185,7 +10185,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR04")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -10202,7 +10202,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3e556559-8bff-4cab-b9cb-93b05d0bdff3")
-		(property "Reference" "#PWR0172"
+		(property "Reference" "#PWR040"
 			(at 114.3 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -10263,7 +10263,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0172")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -10280,7 +10280,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "401e9b79-6f89-43ee-97a2-cca4357f60b3")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR045"
 			(at 139.7 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -10341,7 +10341,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR036")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -10534,7 +10534,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "43437b73-f678-4643-8dc5-915a145b07ae")
-		(property "Reference" "C88"
+		(property "Reference" "C13"
 			(at 124.968 51.308 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -10598,7 +10598,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "C88")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -10615,7 +10615,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "46833ef1-e560-4222-afa0-2edd16d1b9b1")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR013"
 			(at 58.42 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -10676,7 +10676,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR09")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -10693,7 +10693,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "47801a3e-7fd7-4a79-8d45-70d5bf05cceb")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR016"
 			(at 60.96 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -10753,7 +10753,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR012")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -10771,7 +10771,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4b01c89d-aced-4383-824a-265a7df0b5f9")
-		(property "Reference" "R47"
+		(property "Reference" "R3"
 			(at 38.608 168.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10833,7 +10833,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "R47")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -10850,7 +10850,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4eb1190d-96be-43f7-b488-72e185ffc820")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR029"
 			(at 93.98 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -10911,7 +10911,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR023")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -10928,7 +10928,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4efc419f-5178-4c9f-a70f-74d9140674d0")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR014"
 			(at 60.96 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -10989,7 +10989,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR010")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -11006,7 +11006,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "51a94b82-f7d6-4bee-81f5-72ed6a385098")
-		(property "Reference" "#PWR0213"
+		(property "Reference" "#PWR077"
 			(at 213.36 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -11067,7 +11067,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0213")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -11084,7 +11084,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "538d790d-df52-49a7-8a84-9d9b230a4f11")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR023"
 			(at 73.66 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -11144,7 +11144,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR017")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -11161,7 +11161,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "567206d8-493c-4930-be01-8d81e0b6aab7")
-		(property "Reference" "#PWR0218"
+		(property "Reference" "#PWR065"
 			(at 187.96 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -11222,7 +11222,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0218")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -11324,7 +11324,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ade9da2-4730-4c61-a01a-24868b18b761")
-		(property "Reference" "TP33"
+		(property "Reference" "TP2"
 			(at 73.66 172.72 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11383,7 +11383,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "TP33")
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -11401,7 +11401,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5f5202fb-59f3-4d85-b622-654d478989da")
-		(property "Reference" "R46"
+		(property "Reference" "R1"
 			(at 30.988 168.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11463,7 +11463,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "R46")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -11480,7 +11480,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5fe6d58f-5c9f-428f-b6c5-36c72e54f100")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR044"
 			(at 139.7 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -11540,7 +11540,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR035")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -11557,7 +11557,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "611e3643-4274-42bd-83a0-2b49e15276f8")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR057"
 			(at 165.1 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -11617,7 +11617,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR048")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -11635,7 +11635,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "653c1b48-9e96-4178-89dd-62b95bb45310")
-		(property "Reference" "R2"
+		(property "Reference" "R5"
 			(at 43.688 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11697,7 +11697,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "R2")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -11714,7 +11714,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "659ab7fc-b537-4e2e-b358-a860936711ae")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR047"
 			(at 144.78 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -11775,7 +11775,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR038")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -11792,7 +11792,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "67a8c9c4-1061-4160-a47a-a792bb06c337")
-		(property "Reference" "#PWR0217"
+		(property "Reference" "#PWR064"
 			(at 182.88 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -11853,7 +11853,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0217")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -11961,7 +11961,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d485c35-a9c0-43f4-ab7d-46ee9fd32624")
-		(property "Reference" "TP35"
+		(property "Reference" "TP4"
 			(at 182.88 150.495 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12020,7 +12020,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "TP35")
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -12037,7 +12037,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e5d8e16-958a-4935-a705-936c5630fecb")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG02"
 			(at 60.96 61.595 0)
 			(hide yes)
 			(show_name no)
@@ -12098,7 +12098,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#FLG01")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -12115,7 +12115,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6ea41ab7-2cea-432e-8716-b7eb69974c7e")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR026"
 			(at 88.9 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -12175,7 +12175,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR020")
+					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -12292,7 +12292,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "76811e33-b409-4a1b-bf71-1292af17685c")
-		(property "Reference" "#PWR0163"
+		(property "Reference" "#PWR08"
 			(at 40.64 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -12353,7 +12353,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0163")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -12494,7 +12494,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ef60ccd-8711-412a-9cde-3ff371fdf8dc")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR011"
 			(at 55.88 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12555,7 +12555,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR07")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -12572,7 +12572,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "81c8461d-09db-403b-9d38-afd08ac918fc")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR022"
 			(at 73.66 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -12633,7 +12633,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR016")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -12650,7 +12650,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "82765da0-7a62-4cca-a799-6b00992f0be0")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR035"
 			(at 95.25 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -12710,7 +12710,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR029")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -12727,7 +12727,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8352bb9e-a4a2-45a0-a7ba-05c1e1ff07b1")
-		(property "Reference" "#PWR0212"
+		(property "Reference" "#PWR076"
 			(at 213.36 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -12787,7 +12787,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0212")
+					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -12804,7 +12804,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8395e4f2-6117-429c-a421-2c9e19ae2d55")
-		(property "Reference" "TP32"
+		(property "Reference" "TP1"
 			(at 73.66 168.275 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12863,7 +12863,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "TP32")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -12961,7 +12961,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8647688a-6909-4cb3-a3ee-93b7d617f3af")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR059"
 			(at 165.1 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -13021,7 +13021,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR050")
+					(reference "#PWR059")
 					(unit 1)
 				)
 			)
@@ -13038,7 +13038,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "891f12b7-fdd4-4e26-b058-a7fdf0be9abd")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR031"
 			(at 99.06 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -13099,7 +13099,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR025")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -13116,7 +13116,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "89a45e7d-1c44-4217-9ad7-a44fc0e5311d")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR060"
 			(at 165.1 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -13177,7 +13177,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR051")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -13194,7 +13194,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8cda032a-0614-4dc0-b8ab-b21649da8a8f")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR046"
 			(at 144.78 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -13254,7 +13254,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR037")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -13271,7 +13271,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d3803c9-0238-4540-8634-83451f9ea242")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR09"
 			(at 45.72 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -13332,7 +13332,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR06")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -13349,7 +13349,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8f8bb5e4-0e79-41d1-a3e2-a01872893c0e")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR037"
 			(at 109.22 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -13410,7 +13410,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR031")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -13505,7 +13505,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "93995ee8-f126-437d-9e42-6ec2089421b7")
-		(property "Reference" "TP36"
+		(property "Reference" "TP5"
 			(at 187.96 150.495 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13564,7 +13564,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "TP36")
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -13581,7 +13581,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "95761da9-406b-47a1-ba28-82b40ab09126")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR051"
 			(at 147.32 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -13642,7 +13642,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR042")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -13659,7 +13659,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "984fba2e-dd42-4224-9541-833e1e6ee7bd")
-		(property "Reference" "#PWR0198"
+		(property "Reference" "#PWR018"
 			(at 66.04 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -13719,7 +13719,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0198")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -13736,7 +13736,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9cd421a9-8c26-4cc3-8511-f361be11610c")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR06"
 			(at 34.29 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -13797,7 +13797,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR03")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -13814,7 +13814,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9d749fd0-ca0c-48ac-a925-a46eea3f87e3")
-		(property "Reference" "#PWR0164"
+		(property "Reference" "#PWR04"
 			(at 33.02 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -13875,7 +13875,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0164")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -13892,7 +13892,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a1151394-df5a-4d8f-af81-6763ae37ae7d")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR058"
 			(at 165.1 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -13953,7 +13953,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR049")
+					(reference "#PWR058")
 					(unit 1)
 				)
 			)
@@ -13970,7 +13970,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a156e43d-62b6-49a2-af16-6332609d17ec")
-		(property "Reference" "#PWR0202"
+		(property "Reference" "#PWR070"
 			(at 203.2 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -14030,7 +14030,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0202")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -14047,7 +14047,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a244d5dc-2c82-47c1-a5f6-5e38aa7073f0")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR055"
 			(at 162.56 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -14107,7 +14107,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR046")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -14124,7 +14124,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a26b4121-84ef-4e81-8779-00c27a838baa")
-		(property "Reference" "#PWR0201"
+		(property "Reference" "#PWR069"
 			(at 203.2 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -14185,7 +14185,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0201")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -14367,7 +14367,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a8c7ca2e-0868-47df-afda-58c683d537aa")
-		(property "Reference" "C91"
+		(property "Reference" "C18"
 			(at 198.628 151.638 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -14431,7 +14431,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "C91")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -14448,7 +14448,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa67a175-9b34-41b7-bf9b-1ca752b00849")
-		(property "Reference" "#PWR0162"
+		(property "Reference" "#PWR010"
 			(at 48.26 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -14509,7 +14509,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0162")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -14526,7 +14526,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aaa1be7c-65a0-4d34-93a7-1fa81b5e1433")
-		(property "Reference" "D7"
+		(property "Reference" "D2"
 			(at 38.1 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14599,7 +14599,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "D7")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -14884,7 +14884,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "af78aaa7-81a8-46d9-b0ae-f77847fe5ec5")
-		(property "Reference" "C78"
+		(property "Reference" "C11"
 			(at 114.808 51.308 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -14948,7 +14948,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "C78")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -15043,7 +15043,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "afca50d6-3644-4520-8424-702ffc89d839")
-		(property "Reference" "#PWR0209"
+		(property "Reference" "#PWR067"
 			(at 198.12 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -15104,7 +15104,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0209")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -15209,7 +15209,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b91a3dce-0693-47a3-b77f-5279a6f985aa")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR027"
 			(at 88.9 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -15270,7 +15270,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR021")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -15287,7 +15287,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b9efccee-1f24-4837-a0d6-285d2ce8b467")
-		(property "Reference" "#PWR0188"
+		(property "Reference" "#PWR042"
 			(at 124.46 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -15348,7 +15348,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0188")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -15365,7 +15365,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bbb9bd86-3d6d-4878-b21e-af904fa4a1ce")
-		(property "Reference" "#PWR0199"
+		(property "Reference" "#PWR063"
 			(at 177.8 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -15426,7 +15426,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0199")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -15443,7 +15443,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bbe7c862-8cc1-4e08-a21d-4e233fcee599")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR032"
 			(at 105.41 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -15504,7 +15504,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR026")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -15602,7 +15602,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c7b57389-9ea6-4f44-937f-134cde273a3a")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR050"
 			(at 147.32 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -15662,7 +15662,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR041")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -15760,7 +15760,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c926ad9c-74ad-4f08-b4d9-f6baf03ce63c")
-		(property "Reference" "IC24"
+		(property "Reference" "IC6"
 			(at 198.12 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15831,7 +15831,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "IC24")
+					(reference "IC6")
 					(unit 1)
 				)
 			)
@@ -15848,7 +15848,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ca7e4623-6305-4740-91e6-854828ad4f25")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR036"
 			(at 104.14 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -15909,7 +15909,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR030")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -15926,7 +15926,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "caacd190-f554-4f2c-8f72-40584be377ba")
-		(property "Reference" "IC25"
+		(property "Reference" "IC7"
 			(at 198.12 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15997,7 +15997,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "IC25")
+					(reference "IC7")
 					(unit 1)
 				)
 			)
@@ -16014,7 +16014,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cf8955cc-ea04-43fc-bbc1-522036f25489")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR015"
 			(at 60.96 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -16075,7 +16075,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR011")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -16092,7 +16092,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cff68c9c-6a72-41b4-99d7-85dedc3d0331")
-		(property "Reference" "R6"
+		(property "Reference" "R10"
 			(at 217.17 127.508 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16154,7 +16154,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "R6")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -16171,7 +16171,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d04c00a9-f50b-474e-8719-431105d65a16")
-		(property "Reference" "C92"
+		(property "Reference" "C19"
 			(at 206.248 151.638 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16235,7 +16235,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "C92")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -16252,7 +16252,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d08b333b-2bc3-4186-a554-894af8b866ea")
-		(property "Reference" "#PWR0203"
+		(property "Reference" "#PWR071"
 			(at 203.2 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -16313,7 +16313,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0203")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -16330,7 +16330,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d0a471d1-fcca-4805-999f-11d15688d78f")
-		(property "Reference" "C83"
+		(property "Reference" "C12"
 			(at 119.888 51.308 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16394,7 +16394,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "C83")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -16411,7 +16411,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d1306737-dc8b-4d96-84a1-45252c9020aa")
-		(property "Reference" "C11"
+		(property "Reference" "C14"
 			(at 140.208 151.638 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16475,7 +16475,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "C11")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -16492,7 +16492,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d22afb66-ed12-45e8-ba96-0b9b9c82e801")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR012"
 			(at 55.88 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -16552,7 +16552,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR08")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -16569,7 +16569,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d3d61d4f-5d4b-4f73-933e-36bda0b28b8b")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR043"
 			(at 139.7 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -16630,7 +16630,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR034")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -16647,7 +16647,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d3e9f67f-03e0-48d8-b9b7-57adfe045c02")
-		(property "Reference" "#PWR0210"
+		(property "Reference" "#PWR074"
 			(at 205.74 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -16707,7 +16707,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0210")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -16725,7 +16725,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7f0348d-cc9e-4aa0-b850-c6d6e5f53c42")
-		(property "Reference" "R3"
+		(property "Reference" "R7"
 			(at 152.908 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16787,7 +16787,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "R3")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -16804,7 +16804,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e33d8a8f-7c04-450c-bbf5-75b8eb15793d")
-		(property "Reference" "R5"
+		(property "Reference" "R9"
 			(at 217.17 104.648 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16866,7 +16866,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "R5")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -16883,7 +16883,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3a74c3c-2398-4c7a-95dd-7fa4b4670090")
-		(property "Reference" "C14"
+		(property "Reference" "C17"
 			(at 170.688 151.638 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -16947,7 +16947,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "C14")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -16964,7 +16964,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e88dc517-fcfc-4f9e-a5ad-dd50dd8ccdd0")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR048"
 			(at 144.78 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -17024,7 +17024,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR039")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -17041,7 +17041,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e9fb853f-9ef4-4812-85a9-630019abca0f")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR028"
 			(at 93.98 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -17102,7 +17102,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR022")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -17119,7 +17119,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "eb41688a-411a-4062-aa87-3f4430b444d0")
-		(property "Reference" "#PWR0208"
+		(property "Reference" "#PWR066"
 			(at 198.12 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -17179,7 +17179,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0208")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -17196,7 +17196,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ef946265-b7c3-46be-bd3c-2330d86e5fc0")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR049"
 			(at 144.78 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -17257,7 +17257,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR040")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -17274,7 +17274,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "efefd258-48bf-423e-abca-db8819b5145a")
-		(property "Reference" "#PWR0197"
+		(property "Reference" "#PWR019"
 			(at 66.04 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -17335,7 +17335,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0197")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -17352,7 +17352,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f07b833c-9aed-4489-963f-716d2aff4418")
-		(property "Reference" "#PWR0165"
+		(property "Reference" "#PWR03"
 			(at 33.02 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -17412,7 +17412,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0165")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -17429,7 +17429,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f1b9f507-cc29-4d73-9f3c-80d958493c3a")
-		(property "Reference" "#PWR0211"
+		(property "Reference" "#PWR075"
 			(at 205.74 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -17490,7 +17490,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR0211")
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -17507,7 +17507,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f30b4f9f-ab99-44b7-8079-23e1158ed9ad")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR021"
 			(at 73.66 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -17568,7 +17568,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "#PWR015")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -17666,7 +17666,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9c5e491-38a2-48af-9ec3-9305c3fce7ed")
-		(property "Reference" "IC23"
+		(property "Reference" "IC5"
 			(at 198.12 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17737,7 +17737,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "IC23")
+					(reference "IC5")
 					(unit 1)
 				)
 			)
@@ -17754,7 +17754,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe1cf38b-69df-4aa4-8647-811fc740eecb")
-		(property "Reference" "C93"
+		(property "Reference" "C20"
 			(at 213.868 151.638 0)
 			(show_name no)
 			(do_not_autoplace yes)
@@ -17818,7 +17818,7 @@
 		(instances
 			(project "USB_Amp"
 				(path "/093e0830-b5b3-484f-9b49-e10f970359e6"
-					(reference "C93")
+					(reference "C20")
 					(unit 1)
 				)
 			)
