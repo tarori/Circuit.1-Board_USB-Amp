@@ -2399,7 +2399,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "Q_NPN_SC59"
+			(property "Value" "NPN"
 				(at 2.54 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)

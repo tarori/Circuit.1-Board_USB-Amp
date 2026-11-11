@@ -3299,7 +3299,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "Q_PNP_SC59"
+			(property "Value" "PNP"
 				(at 2.54 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)

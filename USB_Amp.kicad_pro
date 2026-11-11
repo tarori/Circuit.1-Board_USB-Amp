@@ -117,7 +117,7 @@
         "net_conflict": "warning",
         "nonmirrored_text_on_back_layer": "warning",
         "npth_inside_courtyard": "error",
-        "padstack": "warning",
+        "padstack": "ignore",
         "pth_inside_courtyard": "error",
         "shorting_items": "error",
         "silk_edge_clearance": "ignore",
@@ -158,7 +158,7 @@
         "min_silk_clearance": 0.0,
         "min_text_height": 0.7,
         "min_text_thickness": 0.15,
-        "min_through_hole_diameter": 0.35,
+        "min_through_hole_diameter": 0.3,
         "min_track_width": 0.1524,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.6,
@@ -259,10 +259,10 @@
         },
         {
           "diameter": 0.6,
-          "drill": 0.35
+          "drill": 0.3
         },
         {
-          "diameter": 0.8,
+          "diameter": 0.9,
           "drill": 0.5
         }
       ],
@@ -747,7 +747,7 @@
         "uuid": "f24b930c-14b2-4cf6-b2c8-3da2078617ae"
       }
     ],
-    "used_designators": "CON1-4,#PWR1-227,R1-64,#FLG1-7,U1-10,C1-102,FB1-5,Q1-4,IC1-26,X1-3,TP1-42,D1-8,HT1-6,L1-3,SW1-2,JP1-2,DR1-4",
+    "used_designators": "CON1-4,#PWR1-240,R1-67,#FLG1-7,U1-10,C1-108,FB1-5,Q1-4,IC1-28,X1-3,TP1-42,D1-8,HT1-6,L1-3,SW1-2,JP1-6,DR1-4,NT1-2",
     "variants": []
   },
   "sheets": [
