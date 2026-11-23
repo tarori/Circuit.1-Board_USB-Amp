@@ -148,7 +148,7 @@
         "max_error": 0.005,
         "min_clearance": 0.1524,
         "min_connection": 0.1524,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.4,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.4,
@@ -156,11 +156,11 @@
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
-        "min_text_height": 0.7,
+        "min_text_height": 0.8,
         "min_text_thickness": 0.15,
         "min_through_hole_diameter": 0.3,
         "min_track_width": 0.1524,
-        "min_via_annular_width": 0.1,
+        "min_via_annular_width": 0.15,
         "min_via_diameter": 0.6,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
@@ -548,7 +548,7 @@
         "track_width": 0.2032,
         "tuning_profile": "",
         "via_diameter": 0.6,
-        "via_drill": 0.35,
+        "via_drill": 0.3,
         "wire_width": 6
       },
       {
@@ -751,7 +751,7 @@
         "uuid": "f24b930c-14b2-4cf6-b2c8-3da2078617ae"
       }
     ],
-    "used_designators": "#FLG1-7,#PWR1-241,C1-109,CON1-4,D1-8,DR1-4,FB1-5,HT1-6,IC1-28,JP1-6,L1-3,NT1-2,Q1-4,R1-67,SW1-2,TP1-42,U1-10,X1-3",
+    "used_designators": "#FLG1-7,#PWR1-252,C1-110,CON1-4,D1-8,DR1-4,FB1-5,HT1-6,IC1-28,JP1-6,L1-3,NT1-2,Q1-4,R1-81,SW1-2,TP1-42,U1-10,X1-3",
     "variants": []
   },
   "sheets": [
