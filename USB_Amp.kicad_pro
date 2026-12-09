@@ -63,10 +63,10 @@
           "min_clearance": 0.2032,
           "min_island_area": 10.0,
           "min_thickness": 0.2032,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.254,
-          "thermal_relief_spoke_width": 0.508
+          "thermal_relief_gap": 0.2032,
+          "thermal_relief_spoke_width": 0.3048
         }
       },
       "diff_pair_dimensions": [
@@ -266,6 +266,10 @@
         },
         {
           "diameter": 0.9,
+          "drill": 0.5
+        },
+        {
+          "diameter": 1.0,
           "drill": 0.5
         }
       ],
@@ -751,7 +755,7 @@
         "uuid": "f24b930c-14b2-4cf6-b2c8-3da2078617ae"
       }
     ],
-    "used_designators": "#FLG1-7,#PWR1-252,C1-110,CON1-4,D1-8,DR1-4,FB1-5,HT1-6,IC1-28,JP1-6,L1-3,NT1-2,Q1-4,R1-81,SW1-2,TP1-42,U1-10,X1-3",
+    "used_designators": "#FLG1-7,#PWR1-254,C1-110,CON1-17,D1-8,DR1-4,FB1-5,HT1-6,IC1-28,JP1-6,L1-3,NT1-2,Q1-4,R1-83,SW1-2,TP1-42,U1-10,X1-3",
     "variants": []
   },
   "sheets": [

@@ -2,4 +2,5 @@ Gerber/
 gerb/
 gerb.zip
 *.lck
+*.net
 *-backups/

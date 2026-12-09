@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 6,
+    "active_layer": 2,
     "active_layer_preset": "",
     "auto_track_width": false,
     "hidden_netclasses": [],
@@ -17,9 +17,9 @@
     },
     "prototype_zone_fills": false,
     "selection_filter": {
-      "dimensions": true,
+      "dimensions": false,
       "footprints": false,
-      "graphics": true,
+      "graphics": false,
       "keepouts": true,
       "lockedItems": false,
       "otherItems": true,
@@ -126,8 +126,8 @@
   "project": {
     "files": [
       {
-        "name": "USB_Amp.kicad_pcb",
-        "open": true,
+        "name": "USB_Amp.kicad_sch",
+        "open": false,
         "window": {
           "display": 0,
           "maximized": true,
@@ -138,7 +138,7 @@
         }
       },
       {
-        "name": "USB_Amp.kicad_sch",
+        "name": "USB_Amp.kicad_pcb",
         "open": false,
         "window": {
           "display": 0,
