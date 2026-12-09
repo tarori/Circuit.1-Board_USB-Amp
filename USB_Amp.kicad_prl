@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 2,
+    "active_layer": 6,
     "active_layer_preset": "",
     "auto_track_width": false,
     "hidden_netclasses": [],
@@ -126,7 +126,7 @@
   "project": {
     "files": [
       {
-        "name": "USB_Amp.kicad_sch",
+        "name": "USB_Amp.kicad_pcb",
         "open": true,
         "window": {
           "display": 0,
@@ -138,8 +138,8 @@
         }
       },
       {
-        "name": "USB_Amp.kicad_pcb",
-        "open": true,
+        "name": "USB_Amp.kicad_sch",
+        "open": false,
         "window": {
           "display": 0,
           "maximized": true,
