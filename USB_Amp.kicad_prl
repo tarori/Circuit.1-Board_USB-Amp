@@ -19,15 +19,15 @@
     "selection_filter": {
       "dimensions": true,
       "footprints": false,
-      "graphics": false,
+      "graphics": true,
       "keepouts": true,
       "lockedItems": false,
       "otherItems": true,
       "pads": false,
-      "text": false,
+      "text": true,
       "tracks": true,
       "vias": true,
-      "zones": false
+      "zones": true
     },
     "visible_items": [
       "vias",
@@ -124,7 +124,32 @@
   },
   "open_jobsets": [],
   "project": {
-    "files": []
+    "files": [
+      {
+        "name": "USB_Amp.kicad_sch",
+        "open": true,
+        "window": {
+          "display": 0,
+          "maximized": true,
+          "pos_x": -9,
+          "pos_y": -9,
+          "size_x": 1938,
+          "size_y": 1158
+        }
+      },
+      {
+        "name": "USB_Amp.kicad_pcb",
+        "open": true,
+        "window": {
+          "display": 0,
+          "maximized": true,
+          "pos_x": -9,
+          "pos_y": -9,
+          "size_x": 1938,
+          "size_y": 1158
+        }
+      }
+    ]
   },
   "schematic": {
     "hierarchy_collapsed": [],
@@ -137,7 +162,7 @@
       "pins": false,
       "ruleAreas": true,
       "symbols": true,
-      "text": true,
+      "text": false,
       "wires": true
     }
   }

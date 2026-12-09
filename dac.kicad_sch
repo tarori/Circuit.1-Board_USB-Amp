@@ -20526,7 +20526,7 @@
 				)
 			)
 		)
-		(property "Value" "AK4493"
+		(property "Value" "AK4493S"
 			(at 205.74 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
